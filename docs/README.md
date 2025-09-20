@@ -1,17 +1,12 @@
-# User agreement 
-
-Please check out License Agreement for personal usage terms and limitations
-
----
-
 # Math formulas
 ## Area
-- Circle: S = πR²
+- Circle: S = ?R?
 - Rectangle: S = ab
-- Square: S = a²
+- Square: S = a?
 
 ## Perimeter
-- Circle: P = 2πR
+- Circle: P = 2?R
 - Rectangle: P = 2a + 2b
 - Square: P = 4a
 
+# Some change for Lesson 6 practice
